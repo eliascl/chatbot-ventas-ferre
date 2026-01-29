@@ -1,0 +1,326 @@
+[
+  {
+    "id": "1",
+    "name": "Juan Pérez",
+    "score": 45,
+    "status": "B",
+    "assignedTo": "chatbot",
+    "lastMessage": "¡Hola Juan! Me da mucho gusto que te interese nuestra cortadora de concreto. ¿Para qué proyecto la necesitas?",
+    "messages": [
+      {
+        "id": "1",
+        "from": "user",
+        "text": "Hola, estoy buscando una cortadora de concreto",
+        "timestamp": "2024-01-15T10:30:00Z"
+      },
+      {
+        "id": "2",
+        "from": "bot",
+        "text": "¡Hola Juan! Me da mucho gusto que te interese nuestra cortadora de concreto. ¿Para qué proyecto la necesitas?",
+        "timestamp": "2024-01-15T10:31:00Z"
+      }
+    ],
+    "assignedAt": "2026-01-29T15:21:45.936Z"
+  },
+  {
+    "id": "2",
+    "name": "María López",
+    "score": 20,
+    "status": "C",
+    "assignedTo": "chatbot",
+    "lastMessage": "",
+    "messages": []
+  },
+  {
+    "id": "3",
+    "name": "Carlos Rodríguez",
+    "score": 75,
+    "status": "A",
+    "assignedTo": "human",
+    "lastMessage": "Necesito un presupuesto urgente para mañana",
+    "messages": [
+      {
+        "id": "1",
+        "from": "user",
+        "text": "Hola, necesito un presupuesto urgente para mañana",
+        "timestamp": "2024-01-15T14:20:00Z"
+      },
+      {
+        "id": "2",
+        "from": "human",
+        "text": "¡Perfecto Carlos! Entiendo que necesitas una cotización urgente. ¿Podrías contarme más detalles sobre el proyecto?",
+        "timestamp": "2024-01-15T14:21:00Z"
+      },
+      {
+        "id": "3",
+        "from": "user",
+        "text": "Sí, es para un proyecto de construcción, necesito varias máquinas",
+        "timestamp": "2024-01-15T14:22:00Z"
+      }
+    ]
+  },
+  {
+    "id": "4",
+    "name": "Ana Martínez",
+    "score": 35,
+    "status": "B",
+    "assignedTo": "chatbot",
+    "lastMessage": "Solo estoy viendo opciones, no sé si comprar",
+    "messages": [
+      {
+        "id": "1",
+        "from": "user",
+        "text": "Solo estoy viendo opciones, no sé si comprar",
+        "timestamp": "2024-01-15T16:00:00Z"
+      },
+      {
+        "id": "2",
+        "from": "bot",
+        "text": "Entiendo Ana, es normal explorar opciones antes de decidir. ¿Te gustaría que te ayude a entender mejor qué modelo se ajusta a tus necesidades?",
+        "timestamp": "2024-01-15T16:01:00Z"
+      }
+    ]
+  },
+  {
+    "id": "5",
+    "name": "Roberto Silva",
+    "score": 85,
+    "status": "A",
+    "assignedTo": "human",
+    "lastMessage": "Quiero hacer una cotización y comprar esta semana",
+    "messages": [
+      {
+        "id": "1",
+        "from": "user",
+        "text": "Quiero hacer una cotización y comprar esta semana",
+        "timestamp": "2024-01-15T11:15:00Z"
+      },
+      {
+        "id": "2",
+        "from": "human",
+        "text": "Excelente Roberto, me alegra saber que estás listo para avanzar. ¿Qué tipo de equipo necesitas específicamente?",
+        "timestamp": "2024-01-15T11:16:00Z"
+      },
+      {
+        "id": "3",
+        "from": "user",
+        "text": "Necesito una cortadora de concreto profesional, es urgente",
+        "timestamp": "2024-01-15T11:17:00Z"
+      },
+      {
+        "id": "4",
+        "from": "human",
+        "text": "Perfecto, tenemos varios modelos profesionales disponibles. ¿Cuál es el tamaño del proyecto para recomendarte el mejor modelo?",
+        "timestamp": "2024-01-15T11:18:00Z"
+      }
+    ]
+  },
+  {
+    "id": "6",
+    "name": "Luis Fernández",
+    "score": 60,
+    "status": "B",
+    "assignedTo": "chatbot",
+    "lastMessage": "Me interesa conocer los precios",
+    "messages": [
+      {
+        "id": "1",
+        "from": "user",
+        "text": "Buenos días",
+        "timestamp": "2024-01-16T09:00:00Z"
+      },
+      {
+        "id": "2",
+        "from": "bot",
+        "text": "¡Buenos días! ¿En qué puedo ayudarte hoy?",
+        "timestamp": "2024-01-16T09:01:00Z"
+      },
+      {
+        "id": "3",
+        "from": "user",
+        "text": "Me interesa conocer los precios",
+        "timestamp": "2024-01-16T09:02:00Z"
+      }
+    ]
+  },
+  {
+    "id": "7",
+    "name": "Patricia García",
+    "score": 90,
+    "status": "A",
+    "assignedTo": "human",
+    "lastMessage": "Necesito comprar hoy mismo, tengo el presupuesto listo",
+    "messages": [
+      {
+        "id": "1",
+        "from": "user",
+        "text": "Hola, necesito comprar hoy mismo, tengo el presupuesto listo",
+        "timestamp": "2024-01-16T10:00:00Z"
+      },
+      {
+        "id": "2",
+        "from": "human",
+        "text": "¡Excelente Patricia! Me da mucho gusto saber que estás lista para avanzar. ¿Qué equipo específicamente necesitas?",
+        "timestamp": "2024-01-16T10:01:00Z"
+      },
+      {
+        "id": "3",
+        "from": "user",
+        "text": "Una cortadora de concreto, necesito que sea profesional y de buena calidad",
+        "timestamp": "2024-01-16T10:02:00Z"
+      },
+      {
+        "id": "4",
+        "from": "human",
+        "text": "Perfecto, tenemos excelentes opciones. ¿Para qué tipo de proyecto la necesitas?",
+        "timestamp": "2024-01-16T10:03:00Z"
+      }
+    ]
+  },
+  {
+    "id": "8",
+    "name": "Miguel Torres",
+    "score": 15,
+    "status": "C",
+    "assignedTo": "chatbot",
+    "lastMessage": "Solo estoy investigando, no estoy seguro",
+    "messages": [
+      {
+        "id": "1",
+        "from": "user",
+        "text": "Hola",
+        "timestamp": "2024-01-16T11:00:00Z"
+      },
+      {
+        "id": "2",
+        "from": "bot",
+        "text": "¡Hola! ¿En qué puedo ayudarte?",
+        "timestamp": "2024-01-16T11:01:00Z"
+      },
+      {
+        "id": "3",
+        "from": "user",
+        "text": "Solo estoy investigando, no estoy seguro",
+        "timestamp": "2024-01-16T11:02:00Z"
+      }
+    ]
+  },
+  {
+    "id": "9",
+    "name": "Sofía Ramírez",
+    "score": 70,
+    "status": "A",
+    "assignedTo": "chatbot",
+    "lastMessage": "Quiero hacer una cotización para mi empresa",
+    "messages": [
+      {
+        "id": "1",
+        "from": "user",
+        "text": "Buenas tardes",
+        "timestamp": "2024-01-16T14:00:00Z"
+      },
+      {
+        "id": "2",
+        "from": "bot",
+        "text": "¡Buenas tardes! ¿Cómo puedo ayudarte?",
+        "timestamp": "2024-01-16T14:01:00Z"
+      },
+      {
+        "id": "3",
+        "from": "user",
+        "text": "Quiero hacer una cotización para mi empresa",
+        "timestamp": "2024-01-16T14:02:00Z"
+      },
+      {
+        "id": "4",
+        "from": "bot",
+        "text": "Perfecto, con gusto te ayudo con la cotización. ¿Qué tipo de equipo necesitas?",
+        "timestamp": "2024-01-16T14:03:00Z"
+      }
+    ]
+  },
+  {
+    "id": "10",
+    "name": "Diego Morales",
+    "score": 50,
+    "status": "B",
+    "assignedTo": "chatbot",
+    "lastMessage": "Necesito información sobre sus productos",
+    "messages": [
+      {
+        "id": "1",
+        "from": "user",
+        "text": "Necesito información sobre sus productos",
+        "timestamp": "2024-01-16T15:00:00Z"
+      },
+      {
+        "id": "2",
+        "from": "bot",
+        "text": "Claro, con gusto te proporciono información. ¿Qué tipo de equipo te interesa?",
+        "timestamp": "2024-01-16T15:01:00Z"
+      }
+    ]
+  },
+  {
+    "id": "11",
+    "name": "Laura Sánchez",
+    "score": 80,
+    "status": "A",
+    "assignedTo": "human",
+    "lastMessage": "Tengo un proyecto urgente y necesito comprar esta semana",
+    "messages": [
+      {
+        "id": "1",
+        "from": "user",
+        "text": "Hola, tengo un proyecto urgente y necesito comprar esta semana",
+        "timestamp": "2024-01-16T16:00:00Z"
+      },
+      {
+        "id": "2",
+        "from": "human",
+        "text": "¡Perfecto Laura! Entiendo la urgencia. ¿Qué tipo de equipo necesitas para tu proyecto?",
+        "timestamp": "2024-01-16T16:01:00Z"
+      },
+      {
+        "id": "3",
+        "from": "user",
+        "text": "Necesito una cortadora de concreto profesional, es para un proyecto grande",
+        "timestamp": "2024-01-16T16:02:00Z"
+      },
+      {
+        "id": "4",
+        "from": "human",
+        "text": "Excelente, tenemos modelos profesionales ideales para proyectos grandes. ¿Podrías contarme más detalles sobre el alcance?",
+        "timestamp": "2024-01-16T16:03:00Z"
+      }
+    ]
+  },
+  {
+    "id": "12",
+    "name": "Fernando Castro",
+    "score": 25,
+    "status": "C",
+    "assignedTo": "chatbot",
+    "lastMessage": "Tal vez más adelante",
+    "messages": [
+      {
+        "id": "1",
+        "from": "user",
+        "text": "Hola",
+        "timestamp": "2024-01-17T09:00:00Z"
+      },
+      {
+        "id": "2",
+        "from": "bot",
+        "text": "¡Hola! ¿En qué puedo ayudarte?",
+        "timestamp": "2024-01-17T09:01:00Z"
+      },
+      {
+        "id": "3",
+        "from": "user",
+        "text": "Tal vez más adelante",
+        "timestamp": "2024-01-17T09:02:00Z"
+      }
+    ]
+  }
+]
